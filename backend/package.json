@@ -18,7 +18,8 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
+  "private": true,
   "description": "",
   "dependencies": {
     "@nestjs/bull": "^11.0.4",
