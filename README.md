@@ -207,3 +207,9 @@ GET    /api/reseaux                 Réseaux mobiles
 ```
 
 > Documentation Swagger complète : http://localhost:3001/api/docs
+
+## Licence
+
+Logiciel propriétaire, tous droits réservés. © 2026 Kadio Pierre Michael.
+Toute copie, modification, réutilisation ou exploitation demande son accord
+écrit préalable : voir [LICENSE](LICENSE).
